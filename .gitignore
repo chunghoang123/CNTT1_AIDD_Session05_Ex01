@@ -1,9 +1,4 @@
-﻿node_modules/
-dist/
-build/
-.env
-.env.local
-*.log
-.DS_Store
-Thumbs.db
-*.zip
+﻿**/node_modules/
+**/dist/
+**/data.db*
+
